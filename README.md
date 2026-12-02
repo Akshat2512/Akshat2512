@@ -43,7 +43,7 @@ I’m a passionate developer with a **B.Tech in Computer Science** from **Graphi
 ## 🏆 Achievements  
 - Published IEEE Research Paper: **[An Analytical Comparison of Crime Prediction using Machine Learning Techniques](https://ieeexplore.ieee.org/document/10739168)** (Nov 2024)
 - Certifications:
-  - **[Coding Ninjas x Google Cloud](https://drive.google.com/file/d/1ymPemE8-YrXq22yzbWTDfTA3mrmkjOAx/view?usp=sharing) 
+  - **[Coding Ninjas x Google Cloud](https://drive.google.com/file/d/1ymPemE8-YrXq22yzbWTDfTA3mrmkjOAx/view?usp=sharing)** (Coding Ninjas, Dec 2026) 
   - **[JP Morgan Software Engineer Simulation](https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_68f9a71cd4e60dd4d4ccfed7_1763743616879_completion_certificate.pdf)** (Forage, Nov 2025)
   - **[Jenkins: Automated Delivery Pipeline](https://coursera.org/share/c7ecbb3f2c09165f199b6dacccc9633b)** (Coursera, Jul 2024)
 
